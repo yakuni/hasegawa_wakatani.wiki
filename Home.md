@@ -1,1 +1,13 @@
 Welcome to the hasegawa_wakatani wiki!
+
+This repository contains scripts for simulating the Hasegawa-Wakatani turbulence model.
+Few Direct Numerical Simulation (DNS) algorithms are implemented for solving in 2D space or using a single poloidal mode.
+
+The main dependencies are:
+- [Jax](jax.readthedocs.io) : accelerated array library
+- [Diffrax](docs.kidger.site/diffrax) : numerical differential equation solvers
+- [Xarray](docs.xarray.dev) : for saving data simulation
+
+# References
+- [Ozgur Gurcan](https://gurcani.github.io)'s [repo](https://github.com/gurcani/hwak_cuda)
+- [Pierre Morel](https://www.lpp.polytechnique.fr/-Pierre-Morel)
