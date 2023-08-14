@@ -73,7 +73,7 @@ We increased νx because the loss of νy/modes in the y direction
 # `hasegawa_wakatani_findiff_1d`
 Finite difference method of the single poloidal mode model.
 
-In this model keep only poloidal mode. Therefore, we can express n, φ and Ω this way:
+In this model, only one poloidal mode is kept. Therefore, we can express n, φ and Ω this way:
 $$X = \overline{X} + X_k e^{ik_yy} + X_k^* e^{-ik_yy}$$
 where `ky` is a parameter, the single poloidal mode, the most unstable wave number. The equations become:
 $$\frac{\partial \Omega_k}{\partial t} = ik_y \left(\phi_k\frac{\partial \overline{\Omega}}{\partial x} - \Omega_k \frac{\partial \overline{\phi}}{\partial x} \right) + C\left(\phi_k - n_k\right) + ν_x \frac{\partial ^2\Omega_k}{\partial x^2} - ν_y k_y^2 \Omega_k$$
