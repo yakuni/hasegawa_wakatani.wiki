@@ -16,7 +16,8 @@ Nomenclature:
 
 
 # `hasegawa_wakatani_pspectral_2d`
-Pseudo-spectral method (periodic boundaries) of the Hasekawa-Wakatani model.
+Pseudo-spectral method (periodic boundaries) of the Hasekawa-Wakatani model in 2D.
+
 These equations are expressed in the Fourier space.
 $$\frac{\partial \phi_k}{\partial t} = - \frac{C_k}{k^2} (\phi_k -n_k) - ν_k\phi_k + \frac{1}{k^2} [\phi, \Delta{\phi}]_k \qquad \frac{\partial n_k}{\partial t} = C_k (\phi_k -n_k) - i \kappa k_y \phi_k -D_kn_k - [\phi,n]_k$$
 where
@@ -74,7 +75,7 @@ Finite difference method of the single poloidal mode model.
 
 In this model keep only poloidal mode. Therefore, we can express n, φ and Ω this way:
 $$X = \overline{X} + X_k e^{ik_yy} + X_k^* e^{-ik_yy}$$
-where `ky` is a parameter, the sigle poloidal mode, the most unstable wave number. The equations becomes:
+where `ky` is a parameter, the single poloidal mode, the most unstable wave number. The equations become:
 $$\frac{\partial \Omega_k}{\partial t} = ik_y \left(\phi_k\frac{\partial \overline{\Omega}}{\partial x} - \Omega_k \frac{\partial \overline{\phi}}{\partial x} \right) + C\left(\phi_k - n_k\right) + ν_x \frac{\partial ^2\Omega_k}{\partial x^2} - ν_y k_y^2 \Omega_k$$
 
 $$\frac{\partial n_k}{\partial t} = ik_y \left( \left(\frac{\partial \overline{n}}{\partial x} - \kappa\right)\phi_k - \Omega_k \frac{\partial \overline{\phi}}{\partial x}\right) + C\left(\phi_k - n_k\right) + D_x \frac{\partial ^2n_k}{\partial x^2} - D_y k_y^2 n_k$$
