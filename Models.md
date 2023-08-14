@@ -18,7 +18,7 @@ Nomenclature:
 # `hasegawa_wakatani_pspectral_2d`
 Pseudo-spectral method (periodic boundaries) of the Hasekawa-Wakatani model in 2D.
 
-These equations are expressed in the Fourier space.
+We used the 2/3 rule for the zero padding to avoid aliasing effects. These equations are expressed in the Fourier space.
 $$\frac{\partial \phi_k}{\partial t} = - \frac{C_k}{k^2} (\phi_k -n_k) - ν_k\phi_k + \frac{1}{k^2} [\phi, \Delta{\phi}]_k \qquad \frac{\partial n_k}{\partial t} = C_k (\phi_k -n_k) - i \kappa k_y \phi_k -D_kn_k - [\phi,n]_k$$
 where
 $$[\phi, \Delta{\phi}]_k = \mathrm{RFFT2}\left(\mathrm{iRFFT2}(ik_xφ_k)\ \mathrm{iRFFT2}(-ik_yk^2φ_k) - \mathrm{iRFFT2}(ik_yφ_k)\ \mathrm{iRFFT2}(-ik_xk^2φ_k) \right)$$
@@ -117,7 +117,13 @@ In this configuration:
 - we set `κ=0`
 - we add a source term S in the equation of n̅ wich represents the particle injection from the center. Its distribution a gaussian centered on the left hand side of the domain. We also add a small well on the right hand side to act like the loss of the particle at the edges. The equation becomes:
 $$\frac{\partial \overline{n}}{\partial t} = 2 k_y \frac{\partial }{\partial x} \mathrm{Im}\{\phi_k^* n_k\} - (D_z + \mathrm{well})\overline{n} + S$$
-- the boundary conditions are `neumann` on the left hand side and `dirichlet` on the right hand side of the domain.
+- the boundary conditions are:
+
+side | n̅, Ω̅ | nₖ, Ωₖ
+---|---|---
+left | `neumann` | `dirichlet`
+right | `dirichlet` | `dirichlet`
+
 ```yaml
   κ: 0
   tf: 300000
