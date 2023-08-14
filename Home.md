@@ -6,7 +6,7 @@ Few Direct Numerical Simulation (DNS) algorithms are implemented for solving in 
 The main dependencies are:
 - [Jax](https://jax.readthedocs.io) : accelerated array library
 - [Diffrax](https://docs.kidger.site/diffrax) : numerical differential equation solvers
-- [Xarray](https://docs.xarray.dev) : for saving data simulation
+- [Xarray](https://docs.xarray.dev) : for saving the data simulation
 
 # References
 - [Ozgur Gurcan](https://gurcani.github.io)'s [repo](https://github.com/gurcani/hwak_cuda)
