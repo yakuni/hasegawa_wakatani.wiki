@@ -21,7 +21,7 @@ hasegawa_wakatani_pspectral_2d:
 ```shell
 python hasegawa_wakatani/main.py workspace/pspectral_2d/psectral_2d.yaml
 ```
-It will save the data simulation into `workspace/pspectral_2d/psectral_2d.zarr` and produce some plots in the same folder. If you want to handle the data on your own, you can open it using [Xarray](docs.xarray.dev):
+It will save the data simulation into `workspace/pspectral_2d/psectral_2d.zarr` and produce some plots in the same folder. If you want to handle the data on your own, you can open it using [Xarray](https://docs.xarray.dev):
 ```python
 import array as xr
 
