@@ -4,9 +4,9 @@ This repository contains scripts for simulating the Hasegawa-Wakatani turbulence
 Few Direct Numerical Simulation (DNS) algorithms are implemented for solving in 2D space or using a single poloidal mode.
 
 The main dependencies are:
-- [Jax](jax.readthedocs.io) : accelerated array library
-- [Diffrax](docs.kidger.site/diffrax) : numerical differential equation solvers
-- [Xarray](docs.xarray.dev) : for saving data simulation
+- [Jax](https://jax.readthedocs.io) : accelerated array library
+- [Diffrax](https://docs.kidger.site/diffrax) : numerical differential equation solvers
+- [Xarray](https://docs.xarray.dev) : for saving data simulation
 
 # References
 - [Ozgur Gurcan](https://gurcani.github.io)'s [repo](https://github.com/gurcani/hwak_cuda)
