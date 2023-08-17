@@ -126,12 +126,12 @@ right | `dirichlet` | `dirichlet`
 
 ```yaml
   κ: 0
-  tf: 300000
+  tf: 1000000
   boundary: force 0.001
 ```
 where `0.001` is the amplitude of the source term and we increased the simulation time `tf`.
 
-![force_1d](https://github.com/Yakumoo/hasegawa_wakatani/assets/26108275/1df9d481-8bb2-49ea-969e-d9826a2315fc)
+![force_1d](https://github.com/Yakumoo/hasegawa_wakatani/assets/26108275/0b488375-ee6b-4a8d-a74a-1a3e7e354364)
 
 
 # `hasegawa_wakatani_findiff_2d`
