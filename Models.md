@@ -83,6 +83,10 @@ $$\frac{\partial n_k}{\partial t} = ik_y \left( \left(\frac{\partial \overline{n
 
 $$\frac{\partial \overline{\Omega}}{\partial t} = 2 k_y \frac{\partial }{\partial x} \mathrm{Im}\{\phi_k^* \Omega_k\} - \nu_z\overline{\Omega} \qquad \frac{\partial \overline{n}}{\partial t} = 2 k_y \frac{\partial }{\partial x} \mathrm{Im}\{\phi_k^* n_k\} - D_z\overline{n}$$
 
+where
+
+$$\overline{\Omega} = \left(\frac{\partial^2}{\partial x^2} - k_y^2\right ) \overline{\phi} \qquad \Omega_k = \frac{\partial^2}{\partial x^2} \phi_k$$
+
 ```yaml
 hasegawa_wakatani_findiff_1d:
   grid_size: 682
@@ -127,6 +131,7 @@ right | `dirichlet` | `dirichlet`
 
 ```yaml
   κ: 0
+  ky: 1.3
   tf: 1000000
   boundary: force 0.001
 ```
