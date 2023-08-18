@@ -27,7 +27,7 @@ $$[\phi, \Delta{\phi}]_k = \mathrm{RFFT2}\left(\mathrm{iRFFT2}(ik_xφ_k)\ \mathr
 ky≠0 | C | νx * kx^2 + νy * ky^2 | Dx * kx^2 + Dy * ky^2
 ky=0 (zonal flows) | 0 | νz | Dz
 ```yaml
-hasegawa_wakatani_pspectral_2D:
+hasegawa_wakatani_pspectral_2d:
   grid_size: 682
   domain: 50
   atol: 1.0e-10
