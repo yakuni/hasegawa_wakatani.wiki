@@ -31,7 +31,7 @@ hasegawa_wakatani_pspectral_2D:
   grid_size: 682
   domain: 50
   atol: 1.0e-10
-  rtol: 1.0e-6
+  rtol: 1.0e-10
   νx: 1.0e-4
   νy: 1.0e-4
   νz: 1.0e-5
@@ -41,7 +41,8 @@ hasegawa_wakatani_pspectral_2D:
   tf: 500
   video_length: 10
 ```
-https://github.com/Yakumoo/hasegawa_wakatani/assets/26108275/dfd353bb-03be-4cfd-a015-f0cbbfbf9cbd
+https://github.com/Yakumoo/hasegawa_wakatani/assets/26108275/fc988d5d-d355-4c9b-a5fc-273325de48cd
+
 
 # `hasegawa_wakatani_pspectral_1d`
 Pseudo-spectral method of the single poloidal mode of Hasekawa-Wakatani.
