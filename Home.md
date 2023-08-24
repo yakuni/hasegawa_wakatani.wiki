@@ -11,4 +11,4 @@ The main dependencies are:
 # References
 - [Ozgur Gurcan](https://gurcani.github.io)'s [repo](https://github.com/gurcani/hwak_cuda)
 - [Pierre Morel](https://www.lpp.polytechnique.fr/-Pierre-Morel)
-- Other projects: [hw2d](https://github.com/the-rccg/hw2d), [PhiFlow](https://github.com/tum-pbs/PhiFlow)
+- Other awesome projects: [hw2d](https://github.com/the-rccg/hw2d), [PhiFlow](https://github.com/tum-pbs/PhiFlow)
