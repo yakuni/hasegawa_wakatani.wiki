@@ -149,8 +149,33 @@ $$\frac{\partial\Delta \phi}{\partial t} = -[\phi, \Delta \phi] + C (\tilde{\phi
 
 We compute φ by solving Ω=Δφ at each time step.
 
+## Dirichlet
+The initial state is a gaussian in the density field n.
+```yaml
+hasegawa_wakatani_findiff_2d:
+  grid_size: 800
+  domain: 50
+  D: 1.0e-3
+  Dz: 1.0e-5
+  ν: 1.0e-3
+  νz: 1.0e-5
+  boundary: dirichlet
+  acc: 2
+  atol: 1.0e-10
+  rtol: 1.0e-6
+  tf: 500
+  video_length: 10
+  video_fps: 60
+```
+
+https://github.com/Yakumoo/hasegawa_wakatani/assets/26108275/2d5521f9-a395-4b65-8e25-d077adf73119
+
+runtime (GPU RTX 3060) ≈ 90h
+
+
 # `hasegawa_mima_pspectral_2d `
-Pseudo-spectral method of the Hasegawa-Mima model.
+Pseudo-spectral method of the Hasegawa-Mima model. This is the abiabatic limit of the Hasegawa-Wakatani model: when C→∞, we have n=ϕ.
+
 The equation is expressed in the Fourier space.
 $$\frac{\partial \phi_k}{\partial t} = - \frac{[\phi, \phi - \Delta \phi]_k + ik_yκ\phi_k}{1+k^2} - ν k^2\phi_k + \mathrm{forcing} \qquad \qquad νk^2 = ν_z \quad \text{if} \quad k_y=0 $$
 Where the forcing term is a gaussian centered in `kx=0` and `ky=force_ky` with an amplitude `force_amplitude` and a random phase at each step.
