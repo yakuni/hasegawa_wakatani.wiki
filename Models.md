@@ -87,6 +87,16 @@ where
 
 $$\overline{\Omega} = \left(\frac{\partial^2}{\partial x^2} - k_y^2\right ) \overline{\phi} \qquad \Omega_k = \frac{\partial^2}{\partial x^2} \phi_k$$
 
+and (from the dispersion relation, [see](https://arxiv.org/abs/2202.09593))
+
+$$
+\begin{align*}
+    k_{y} &= \underset{k_y}{\mathrm{argmax}}\ γ(\mathbf{k})|_{k_x=0} & γ(\mathbf{k}) &= -A + \sqrt{\frac{H+G}{2}} \\
+    H&=\sqrt{G²+\left(Cκ\frac{k_y}{k²}\right)²} & A &= \frac{1}{2} \left(Dk²+C + \left(\frac{C}{k²} + νk²\right)\right)\\
+    G&=B²+\left(\frac{C}{k}\right)² & B &= \frac{1}{2} \left(Dk²+C - \left(\frac{C}{k²} + νk²\right)\right)
+\end{align*}
+$$
+
 ```yaml
 hasegawa_wakatani_findiff_1d:
   grid_size: 682
