@@ -43,6 +43,7 @@ hasegawa_wakatani_pspectral_2d:
 ```
 https://github.com/Yakumoo/hasegawa_wakatani/assets/26108275/fc988d5d-d355-4c9b-a5fc-273325de48cd
 
+Runtime (GPU RTX 3060) ≈ 1h20
 
 # `hasegawa_wakatani_pspectral_1d`
 Pseudo-spectral method of the single poloidal mode of Hasekawa-Wakatani.
@@ -151,7 +152,7 @@ where `0.001` is the amplitude of the source term and we increased the simulatio
 
 
 # `hasegawa_wakatani_findiff_2d`
-Finite difference method of the Hasegawa-Mima model in 2D.
+Finite difference method of the Hasegawa-Wakatani model in 2D (centered grid).
 
 This is much slower than [`hasegawa_wakatani_pspectral_2d`](https://github.com/Yakumoo/hasegawa_wakatani/wiki/Models#hasegawa_wakatani_pspectral_2d)
 
