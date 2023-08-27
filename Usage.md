@@ -1,9 +1,10 @@
 # Getting started
+Install [Jax](https://github.com/google/jax) with GPU if needed. You might want to create a virtual environment with [venv](https://docs.python.org/3/library/venv.html) for example.
 ```bash
 git clone https://github.com/Yakumoo/hasegawa_wakatani
 cd hasegawa_wakatani && mkdir workspace
+pip install -e .
 ```
-Install [Jax](https://github.com/google/jax) with GPU if needed and the dependencies listed in `requirements.txt`. You might want to create a virtual environment.
 
 # Define your model
 We create a `.yaml` file to define the model we want to use and its parameters. For example:
@@ -19,7 +20,7 @@ hasegawa_wakatani_pspectral_2d:
 
 # Run the simulation
 ```shell
-python hasegawa_wakatani/main.py workspace/pspectral_2d/psectral_2d.yaml
+python -m hasegawa_wakatani workspace/pspectral_2d/psectral_2d.yaml
 ```
 It will save the data simulation into `workspace/pspectral_2d/psectral_2d.zarr` and produce some plots in the same folder. If you want to handle the data on your own, you can open it using [Xarray](https://docs.xarray.dev):
 ```python
@@ -34,18 +35,18 @@ Usually, the dimensions are `time, x, y if 2d, fields` and `da.attrs` contains a
 # To resume a simulation
 Increase `tf` int the `.yaml` file and use the same command as above or use (change the value as you like)
 ```shell
-python hasegawa_wakatani/main.py workspace/pspectral_2d/psectral_2d.zarr --tf 1000
+python -m hasegawa_wakatani workspace/pspectral_2d/psectral_2d.zarr --tf 1000
 ```
 If you just want to start a new longer simulation from the beginning, delete the `.zarr` file first: `rm -rf workspace/pspectral_2d/psectral_2d.zarr`.
 
 # To plot from an existing `.zarr` file
 ```bash
-python hasegawa_wakatani/main.py workspace/pspectral_2d/psectral_2d.zarr
+python -m hasegawa_wakatani workspace/pspectral_2d/psectral_2d.zarr
 ```
 It will recognize the model and plot accordingly.
 
 # To run a command
 A command is a script. You can find them in [`commands.py`](https://github.com/Yakumoo/hasegawa_wakatani/blob/main/hasegawa_wakatani/commands.py). For example:
 ```python
-python hasegawa_wakatani/main.py compare_1d
+python -m hasegawa_wakatani compare_1d
 ```
