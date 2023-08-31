@@ -216,3 +216,18 @@ https://github.com/Yakumoo/hasegawa_wakatani/assets/26108275/9912cc2e-ece5-400e-
 
 # `hasegawa_wakatani_pspectral_3d`
 Similar to `hasegawa_wakatani_pspectral_2d` but $k^2 = k_x^2 + k_y^2 + k_z^2$
+
+```yaml
+hasegawa_wakatani_pspectral_3d:
+  grid_size: 128
+  domain: 50
+  ν: 2.0e-2
+  νz: 1.0e-5
+  D: 1.0e-2
+  Dz: 1.0e-5
+  atol: 1.0e-10
+  rtol: 1.0e-10
+  tf: 300
+```
+
+https://github.com/Yakumoo/hasegawa_wakatani/assets/26108275/8a98d794-c538-4834-8577-73a633184b9c
